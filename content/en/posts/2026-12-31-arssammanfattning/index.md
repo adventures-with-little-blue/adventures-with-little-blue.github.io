@@ -1,7 +1,6 @@
 ---
 title: 'Little Blue’s 2026 Year in Review'
 date: '2026-12-31'
-draft: true
 featured_image: 'packhast.jpg'
 ---
 
