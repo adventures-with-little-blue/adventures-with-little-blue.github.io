@@ -1,10 +1,8 @@
 ---
-agent: ask
-model: GPT-5
-tools: ["codebase", "editFiles"]
+name: translate-hugo-post
 description: Translate a Swedish Hugo post to Finnish or English while preserving Hugo structure and localizing safe external links.
+disable-model-invocation: true
 ---
-
 # Translate Hugo Post
 
 Translate a Hugo post from Swedish to either Finnish or English.
